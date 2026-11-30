@@ -34,6 +34,7 @@ java -cp out app.Main benchmark results.csv
 java -cp out app.Main validate
 ```
 
+
 ## CSV columns
 - algorithm
 - nodes
@@ -46,6 +47,10 @@ java -cp out app.Main validate
 - rerouteCount
 - success
 - path
+
+
+
+
 
 ## Report outline
 Use the same project for:
